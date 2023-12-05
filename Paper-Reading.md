@@ -72,7 +72,7 @@ refer to the original paper to check the meaning of $λ'$.
 
 Additionally, also apply perceptual loss $L_{percp}$ to measure the difference of two images via their semantic features extracted by benchmarking models. The IRN+ model's total loss will be:
 
-$$L_{IRN+} = λ_1L_{recon} + λ_2L_{guide} + λ_3L'_{distr} + \lambda_4L_{percp}$$
+$$L_{IRN+} = λ_1L_{recon} + λ_2L_{guide} + λ_3L'_{distr} + λ_4L_{percp}$$
 
 ## [Hierarchical Conditional Flow: A Unified Framework for Image Super-Resolution and Image Rescaling](https://arxiv.org/abs/2108.05301), ICCV2021
 
