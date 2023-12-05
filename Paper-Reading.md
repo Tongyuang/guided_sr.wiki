@@ -44,7 +44,7 @@ Introduces a case-agnostic $z$ that follows the distribution $p(z)$, the upscale
 3. **Distribution Matching** encourage the model to catch the data distribution q(x) of HR images
 - The original distribution of images. For all image x in sample cloud: $x \in \{{x^{(n)}}\}_{n=1}^{N}$, we assume a distribution $x \sim q(x)$.
 - The downsampled image's distribution is 
-$y \in \{{y^{(n)}}\}_{n=1}^{N}$
+$y \in \{{y^{(n)}}\}^{N}_{n=1}$
 , given $y^{(n)} := f_{\theta}^{y}(x^{(n)})$, $y$ follows the distribution as $y^{(n)} \sim f_{\theta \#}^{y}[q(x)]$.
 - When reconstructing original HD image: $f_{\theta}^{-1}(y^{(n)},z^{(n)})$, we know that $z$ is randomly sampled from latent space, assume that $z^{(n)} \sim p(z)$, and we hope it's case-agnostic, so $p(z)$ and $q(x)$ are not related. so the reconstructed image's distribution is:
 - 
